@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Liste de Tâches</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <header>
+                <h1>📝 Ma Liste de Tâches</h1>
+                <p class="subtitle">Restez organisé et productif</p>
+            </header>
+
+            <div class="input-section">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="todoInput" 
+                        placeholder="Ajouter une nouvelle tâche..."
+                        autocomplete="off"
+                    >
+                    <button id="addBtn" class="btn-add">Ajouter</button>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Toutes</button>
+                    <button class="filter-btn" data-filter="active">En cours</button>
+                    <button class="filter-btn" data-filter="completed">Complétées</button>
+                </div>
+            </div>
+
+            <div class="stats">
+                <span id="totalTasks">Total: 0</span>
+                <span id="completedTasks">Faites: 0</span>
+                <span id="activeTasks">En cours: 0</span>
+            </div>
+
+            <div class="todo-list" id="todoList">
+                <p class="empty-state">Aucune tâche. Commencez à en ajouter!</p>
+            </div>
+
+            <div class="actions">
+                <button id="clearCompleted" class="btn-clear">Effacer les complétées</button>
+                <button id="clearAll" class="btn-danger">Tout supprimer</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
